@@ -1,0 +1,332 @@
+
+/* ALGEMENE INSTELLINGEN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090D19;
+    color: white;
+}
+
+/* NAVIGATIE */
+
+header {
+    background: #101426;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    color: white;
+}
+
+.logo span {
+    color: #A78BFA;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: white;
+    background: #8B5CF6;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(
+            rgba(9,13,25,0.75),
+            rgba(9,13,25,0.95)
+        ),
+        url("https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600")
+        center/cover;
+}
+
+.subtitle {
+    color: #A78BFA;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #A78BFA;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #C4C4D4;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.main-button {
+    display: inline-block;
+    background: #8B5CF6;
+    color: white;
+    padding: 16px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #A78BFA;
+    transform: translateY(-3px);
+}
+
+/* TOERNOOI INFORMATIE */
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background: #17152D;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 180px;
+    border: 1px solid #30264F;
+}
+
+.info-card h3 {
+    color: #A78BFA;
+    margin-bottom: 12px;
+}
+
+/* GAMES */
+
+.games {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.games h2 {
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.game-card {
+    background: #17152D;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.game-card h3 {
+    padding: 20px;
+}
+
+/* AANMELDFORMULIER */
+
+.registration {
+    padding: 70px 20px;
+    background: #101426;
+}
+
+.form-container {
+    max-width: 550px;
+    margin: auto;
+    background: #17152D;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #30264F;
+}
+
+.form-container h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.form-container > p:not(.subtitle) {
+    color: #B8B8CA;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    padding: 14px;
+    background: #27243D;
+    border: 1px solid #49415F;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+}
+
+form input:focus,
+form select:focus {
+    outline: 2px solid #A78BFA;
+}
+
+form input::placeholder {
+    color: #A6A3B5;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 25px 0;
+}
+
+.checkbox input {
+    width: auto;
+    accent-color: #8B5CF6;
+}
+
+form button {
+    padding: 16px;
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #A78BFA;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #090D19;
+    color: #888;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .game-list {
+        grid-template-columns: 1fr;
+    }
+
+    .info {
+        padding: 30px 20px;
+    }
+
+    .info-card {
+        min-width: 100%;
+    }
+
+    .form-container {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .games h2 {
+        font-size: 24px;
+    }
+
+    .form-container h2 {
+        font-size: 27px;
+    }
+}
