@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextLevel Gaming Tournament</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">NEXTLEVEL<span>_</span></h2>
+        <a href="#aanmelden" class="nav-button">Doe mee</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="subtitle">THE ULTIMATE GAMING EVENT</p>
+        <h1>READY TO <span>PLAY?</span></h1>
+        <h2>GAME TOURNAMENT 2026</h2>
+
+        <p class="description">
+            Daag andere gamers uit, toon je skills
+            en strijd om de eerste plaats!
+        </p>
+
+        <a href="#aanmelden" class="main-button">
+            SCHRIJF JE NU IN
+        </a>
+    </div>
+</section>
+
+<section class="info">
+    <div class="info-card">
+        <h3>📅 DATUM</h3>
+        <p>19 December 2026</p>
+    </div>
+
+    <div class="info-card">
+        <h3>🏆 PRIJZENPOT</h3>
+        <p>€ 2.500</p>
+    </div>
+
+    <div class="info-card">
+        <h3>🎮 DEELNEMERS</h3>
+        <p>Maximaal 32 teams</p>
+    </div>
+</section>
+
+<section class="games">
+    <h2>CHOOSE YOUR GAME</h2>
+
+    <div class="game-list">
+        <div class="game-card">
+            <img src="https://placehold.co/400x220/17152d/a78bfa?text=FORTNITE"
+                 alt="Fortnite">
+            <h3>Fortnite</h3>
+        </div>
+
+        <div class="game-card">
+            <img src="https://placehold.co/400x220/17152d/a78bfa?text=VALORANT"
+                 alt="Valorant">
+            <h3>Valorant</h3>
+        </div>
+
+        <div class="game-card">
+            <img src="https://placehold.co/400x220/17152d/a78bfa?text=FC+26"
+                 alt="EA Sports FC">
+            <h3>EA Sports FC 26</h3>
+        </div>
+    </div>
+</section>
+
+<section class="registration" id="aanmelden">
+    <div class="form-container">
+
+        <p class="subtitle">JOIN THE COMPETITION</p>
+        <h2>INSCHRIJVEN</h2>
+        <p>Vul je gegevens in om deel te nemen.</p>
+
+        <form action="#" method="post">
+
+            <label for="naam">Volledige naam</label>
+            <input type="text" id="naam" name="naam"
+                   placeholder="Jouw naam" required>
+
+            <label for="email">E-mailadres</label>
+            <input type="email" id="email" name="email"
+                   placeholder="naam@email.com" required>
+
+            <label for="nickname">Gamertag</label>
+            <input type="text" id="nickname" name="nickname"
+                   placeholder="Jouw gamenaam" required>
+
+            <label for="game">Kies je game</label>
+            <select id="game" name="game" required>
+                <option value="">Selecteer een game</option>
+                <option value="Fortnite">Fortnite</option>
+                <option value="Valorant">Valorant</option>
+                <option value="FC26">EA Sports FC 26</option>
+            </select>
+
+            <label for="team">Teamnaam (optioneel)</label>
+            <input type="text" id="team" name="team"
+                   placeholder="Naam van je team">
+
+            <label class="checkbox">
+                <input type="checkbox" required>
+                Ik ga akkoord met de deelnamevoorwaarden.
+            </label>
+
+            <button type="submit">INSCHRIJVEN 🚀</button>
+
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 NEXTLEVEL GAMING - ALL RIGHTS RESERVED</p>
+</footer>
+
+</body>
+</html>
