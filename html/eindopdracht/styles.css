@@ -1,0 +1,36 @@
+
+header{
+    padding: 30px;
+    background-color: rgb(240, 240, 234)
+ 
+}
+
+header img{
+    height: 200px;
+    width: 600px;
+    
+}
+
+nav{
+    text-align: right;
+    font:  italic;
+    background-color: rgb(240, 240, 234);
+    padding: 20px; 
+}
+
+nav a{
+    color: rgb( 23 ,23 , 23);
+    background-color: rgb(240, 240, 234);
+    text-decoration: none;
+}
+
+footer{
+    padding: 30px;
+    background-color: rgb(240, 240, 234)
+}
+
+
+main{
+    padding: 500px;
+    background-color: rgb( 23 ,23 , 23);
+}
