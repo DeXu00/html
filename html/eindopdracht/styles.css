@@ -105,7 +105,11 @@ color: rgb(240, 240, 234)
     object-fit: cover;
 }
 
-
+.introduction p{
+    color: rgb(240, 240, 234);
+    font-size: 20px;
+    
+}
 
 .gallerybutton a{
     text-decoration: none;
@@ -120,7 +124,7 @@ color: rgb(240, 240, 234)
     flex-direction: column;
     justify-content: center;
     background-color: rgb( 23 ,23 , 23);
-    margin: 400px 0 auto;
+    margin: 0 auto;
     height: 120px;
     width: 50%;
     text-align: center;
