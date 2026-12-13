@@ -197,8 +197,79 @@ display: grid;
     height: 1000px;
    flex: 1;
     background-color: rgb( 43 ,43 , 43);
+    
+    
+}
+
+.submitintroduction{
+    color: rgb(240, 240, 234);
 }
 
 
+.info , legend , label {
+    color: rgb(240, 240, 234)
+}
+
+
+
+form,fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+form{
+    width: 50%;
+}
+
+.rechter{
+       height: 700px;
+    width: 50%;
+
+}
+
+.rechter img{
+       width: 60%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.submitcontent{
+    display: flex;
+    width: 95%;
+    height: 750px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+button{
+   background-color: rgb( 43 ,43 , 43);
+    height: 50px;
+    width: 350px;
+    color: rgb(240, 240, 234);
+    font-size: 20px;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+input{
+    border: 2px solid  rgb( 43 ,43 , 43);
+    border-radius: 8px;
+    padding: 8px;
+    margin: 12px;
+ background-color: rgb(240, 240, 234);
+}
+
+textarea{
+ border: 2px solid  rgb( 43 ,43 , 43);
+    border-radius: 8px;
+    padding: 8px;
+    margin: 12px;
+ background-color: rgb(240, 240, 234);
+}
+
+fieldset{
+    background-color: rgb( 43 ,43 , 43);
+}
 
 
