@@ -131,3 +131,74 @@ color: rgb(240, 240, 234)
     border-radius: 15px;
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+.middel{
+height: 1000px;
+   flex: 1;
+    background-color: rgb( 43 ,43 , 43);
+
+}
+
+.galleryintroduction{
+    color: rgb(240, 240, 234);
+   font-size: 20px;
+}
+
+
+.buildgallery{
+display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+     max-width: 1000px;
+    margin: 0 auto;
+   padding: 10px;
+}
+
+
+.buildphoto{
+    object-fit: cover;
+  display: block;
+   flex-direction: column;
+   gap: 8px;
+   align-items:  center;
+    margin: 0 auto;
+
+}
+
+.buildphoto img{
+    width: 250px;
+     height: 250px;
+   display: flex;
+    flex-direction: column;
+   gap: 8px;
+   align-items:  center;
+    margin: 0 auto;
+
+}
+
+
+
+
+
+
+
+.middele{
+    height: 1000px;
+   flex: 1;
+    background-color: rgb( 43 ,43 , 43);
+}
+
+
+
+
